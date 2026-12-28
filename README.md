@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Sazzath
 
-<!--
-**sazzathh/sazzathh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science and Engineering student. I build machine learning
+and LLM applications in Python, and I'm currently learning Agentic AI.
 
-Here are some ideas to get you started:
+## Projects
+- [PharmaStock](https://github.com/sazzathh/pharma-stock): AI assistant for pharmacies with tool calling and RAG. [Live app](https://pharma-stock-api-bzpw.onrender.com/)
+- [Kinbo](https://github.com/sazzathh/Sales-Agent-with-RAG): sales assistant with hybrid search and an MCP server
+- [HSC Result Prediction](https://github.com/sazzathh/HSC-Result-Prediction): Random Forest pipeline with scikit-learn
+- [Insurance Charge Prediction](https://github.com/sazzathh/Insurance-Charge-Prediction): Gradient Boosting with cross-validation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+**Programming:** Python, SQL, JavaScript, HTML, CSS
+
+**Machine learning:** scikit-learn, pandas, NumPy, PyTorch (learning), data preprocessing, Random Forest, Gradient Boosting, cross-validation, grid search
+
+**LLM and NLP:** RAG, embeddings, semantic and hybrid search, tool calling, prompt design, LangChain, Gemini API, Groq API, MCP
+
+**Backend and databases:** FastAPI, REST APIs, Pydantic, SQLAlchemy, Alembic, PostgreSQL, pgvector, SQLite, JWT authentication
+
+**Tools:** Git, GitHub, Docker, Render, uv, pytest, Streamlit, Gradio
