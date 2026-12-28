@@ -47,6 +47,3 @@ I build retrieval and tool-calling assistants with FastAPI and PostgreSQL, and t
 ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/sazzath-hossen-141053456) · [Email](mailto:sazzathrafee@gmail.com)
